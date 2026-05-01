@@ -1,0 +1,17 @@
+# Ignore environments
+maintenace_env/
+venv/
+.env
+
+# Ignore data and notebooks
+datasets/
+notebooks/
+
+# Ignore cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Ignore Git
+.git/
+.gitignore

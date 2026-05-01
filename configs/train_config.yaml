@@ -1,0 +1,39 @@
+project:
+  name: "Predictive Maintenance"
+  version: "1.0.0"
+  workdir: "../"
+
+# Data Definitions
+data:
+  raw_csv_path: "../datasets/predictive_maintenance.csv"
+  columns_to_drop: ["UDI", "Product ID", "Failure Type"]
+  categorical_columns: ["Type"]
+  target_column: "Target"
+
+# Train
+training:
+  random_state: 42
+  split_size: 0.2
+  smote_strategy: "auto"
+
+
+# XGBoost Hyperparameters
+model:
+  algorithm: "XGBClassifier"
+  params:
+    max_depth: 6
+    learning_rate: 0.05
+    n_estimators: 150
+    objective: "binary:logistic"
+    eval_metric: "logloss"
+    use_label_encoder: false
+
+# Export Destinations
+export:
+  output_dir: "outputs"
+  model_save_dir: "models"
+  pickle_filename: "xgb_model.pkl"
+  onnx_save_dir: "onnx_models"
+  onnx_filename: "xgboost_maintenance_model.onnx"
+
+  

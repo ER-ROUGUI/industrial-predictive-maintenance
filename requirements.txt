@@ -1,12 +1,19 @@
 # Web Server & Framework
 fastapi==0.136.1
 uvicorn[standard]==0.30.1
-
+requests==2.33.1
 # ML Inference Engine
 onnxruntime==1.21.0
-numpy==2.1.0
+numpy==1.26.4
 pandas==2.2.3
+onnx==1.21.0
+onnxmltools==1.16.0
 
 # Utilities
 pydantic==2.10.0
 python-dotenv==1.0.1
+
+imblearn==0.0
+xgboost==3.2.0
+pyyaml==6.0.1
+scikit-learn==1.4.1.post1

@@ -1,13 +1,29 @@
 # Ignore Mac/Windows system files
+# 4. OS & Editor Files
 .DS_Store
+.vscode/
+.idea/
 Thumbs.db
 
 # Ignore Jupyter Notebook checkpoints
 .ipynb_checkpoints/
 */.ipynb_checkpoints/
 
-# Ignore Python cache
-__pycache__/
-*.pyc
 
 maintenace_env/
+venv/
+env/
+
+
+# Data (Never commit raw data!)
+datasets/
+*.csv
+
+# Python Caches
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.pytest_cache/
+
+#Secrets
+.env

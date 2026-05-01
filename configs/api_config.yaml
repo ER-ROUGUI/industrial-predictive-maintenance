@@ -1,0 +1,12 @@
+# configs/api_config.yaml
+
+server:
+  title: "Predictive Maintenance API"
+  version: "1.0.0"
+  host: "0.0.0.0"
+  port: 8000
+
+artifacts:
+
+  onnx_path: "src/onnx_models/xgboost_maintenance_model.onnx"
+  processor_path: "src/models/data_processor.pkl"
